@@ -1,0 +1,13 @@
+{
+  "name": "idocx-desktop-frontend",
+  "version": "1.0.0",
+  "description": "idocx desktop frontend application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^45.8.2"
+  }
+}
