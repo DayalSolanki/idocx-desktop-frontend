@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; object-src 'none'" />
+  <title>IDOCX</title>
+</head>
+<body class="h-full bg-white text-ink antialiased">
+  <div id="app" class="flex h-full flex-col">
+    <nav id="topbar" class="flex flex-none items-center gap-2 px-4 py-3.5"></nav>
+    <main id="dashboard" class="min-h-0 flex-1 overflow-auto pb-8 px-[max(1rem,calc((100%-1400px)/2))]"></main>
+    <div id="panes" class="hidden min-h-0 flex-1 flex-col"></div>
+  </div>
+  <script type="module" src="./renderer.ts"></script>
+</body>
+</html>
