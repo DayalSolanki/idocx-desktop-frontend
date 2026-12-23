@@ -2,12 +2,26 @@
   "name": "idocx-desktop-frontend",
   "version": "1.0.0",
   "description": "idocx desktop frontend application",
-  "main": "main.js",
+  "main": "dist/main/main.js",
   "scripts": {
-    "start": "electron ."
+    "build": "tsc -p tsconfig.main.json && vite build",
+    "start": "npm run build && electron .",
+    "typecheck": "tsc -p tsconfig.main.json --noEmit && tsc -p tsconfig.renderer.json --noEmit",
+    "test": "vitest run"
   },
   "license": "ISC",
   "devDependencies": {
-    "electron": "^45.8.2"
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "electron": "^45.8.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "docx-preview": "^0.4.1",
+    "dompurify": "^3.5.2",
+    "jszip": "^3.10.2"
   }
 }
